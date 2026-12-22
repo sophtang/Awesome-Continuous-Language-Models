@@ -81,13 +81,13 @@ Papers added after the survey's literature cutoff (November 2, 2026) will appear
 
 | Added | Paper | Links | Family |
 |:--|:--|:--|:--|
-| 2026‑12‑21 | <b>AdaELF</b>: Adaptive Sampling for Efficient Embedded Language Flows via Convergence-Aware Early Stopping and $\hat{x}_0$-Decoding | <a href="https://arxiv.org/abs/2612.23806">arXiv</a> | 🧭 Guidance &amp; inference |
+| 2026‑12‑21 | <b>AdaELF</b>: Adaptive Sampling for Efficient Embedded Language Flows via Convergence-Aware Early Stopping and $\hat{x}_0$-Decoding | <a href="https://arxiv.org/abs/2612.23806">arXiv</a> · <a href="https://www.alphaxiv.org/abs/2612.23806">alphaXiv</a> | 🧭 Guidance &amp; inference |
 | 2026‑12‑21 | <b>SC-dLLM</b>: Into the Continuum: Efficient Semi-Continuous Diffusion LLMs | <a href="https://arxiv.org/abs/2612.16310">arXiv</a> · <a href="https://www.alphaxiv.org/abs/2612.16310">alphaXiv</a> · <a href="https://github.com/xyangzhou/SC-dLLM"><img src="https://img.shields.io/github/stars/xyangzhou/SC-dLLM?style=social&label=Code" alt="Code"></a> | 🔀 Hybrid &amp; scheduled |
-| 2026‑12‑21 | <b>Unified Continuous Diffusion</b> for Multimodal Modeling | <a href="https://arxiv.org/abs/2612.06732">arXiv</a> · <a href="https://cvlab-kaist.github.io/Unified-Continuous-Diffusion/">Project</a> | 🧠 Reasoning, multimodal &amp; evaluation |
+| 2026‑12‑21 | <b>Unified Continuous Diffusion</b> for Multimodal Modeling | <a href="https://arxiv.org/abs/2612.06732">arXiv</a> · <a href="https://www.alphaxiv.org/abs/2612.06732">alphaXiv</a> · <a href="https://cvlab-kaist.github.io/Unified-Continuous-Diffusion/">Project</a> | 🧠 Reasoning, multimodal &amp; evaluation |
 | 2026‑12‑21 | <b>FLUNG</b>: Towards Training Your Language Flow Model from Scratch | <a href="https://arxiv.org/abs/2612.06003">arXiv</a> · <a href="https://www.alphaxiv.org/abs/2612.06003">alphaXiv</a> · <a href="https://huggingface.co/black-forest-labs/flung-8b">Model</a> | 🌊 Vocabulary embeddings |
-| 2026‑12‑21 | <b>SwaFlow</b>: A Fully Open Suite for Studying Riemannian Flow Language Models Across Training and Scale | <a href="https://arxiv.org/abs/2611.38244">arXiv</a> · <a href="https://github.com/swallow-llm/swaflow-suite"><img src="https://img.shields.io/github/stars/swallow-llm/swaflow-suite?style=social&label=Code" alt="Code"></a> | 🔺 Simplex &amp; sphere |
-| 2026‑12‑21 | <b>Open CDLM</b>: A Benchmark and Library for Continuous Diffusion Language Models | <a href="https://arxiv.org/abs/2611.27536">arXiv</a> · <a href="https://github.com/polyadic-research/open_cdlm"><img src="https://img.shields.io/github/stars/polyadic-research/open_cdlm?style=social&label=Code" alt="Code"></a> | 🧠 Reasoning, multimodal &amp; evaluation |
-| 2026‑12‑21 | <b>The Generative Gap Between Speculative Drafter and Continuous Diffusion Language Model</b> | <a href="https://arxiv.org/abs/2610.40847">arXiv</a> | 🧠 Reasoning, multimodal &amp; evaluation |
+| 2026‑12‑21 | <b>SwaFlow</b>: A Fully Open Suite for Studying Riemannian Flow Language Models Across Training and Scale | <a href="https://arxiv.org/abs/2611.38244">arXiv</a> · <a href="https://www.alphaxiv.org/abs/2611.38244">alphaXiv</a> · <a href="https://github.com/swallow-llm/swaflow-suite"><img src="https://img.shields.io/github/stars/swallow-llm/swaflow-suite?style=social&label=Code" alt="Code"></a> | 🔺 Simplex &amp; sphere |
+| 2026‑12‑21 | <b>Open CDLM</b>: A Benchmark and Library for Continuous Diffusion Language Models | <a href="https://arxiv.org/abs/2611.27536">arXiv</a> · <a href="https://www.alphaxiv.org/abs/2611.27536">alphaXiv</a> · <a href="https://github.com/polyadic-research/open_cdlm"><img src="https://img.shields.io/github/stars/polyadic-research/open_cdlm?style=social&label=Code" alt="Code"></a> | 🧠 Reasoning, multimodal &amp; evaluation |
+| 2026‑12‑21 | <b>The Generative Gap Between Speculative Drafter and Continuous Diffusion Language Model</b> | <a href="https://arxiv.org/abs/2610.40847">arXiv</a> · <a href="https://www.alphaxiv.org/abs/2610.40847">alphaXiv</a> | 🧠 Reasoning, multimodal &amp; evaluation |
 | 2026‑12‑21 | <b>LAW</b>: Loopholing All the Way: Language Modeling with pure Self-Conditioning | <a href="https://arxiv.org/abs/2610.30068">arXiv</a> · <a href="https://www.alphaxiv.org/abs/2610.30068">alphaXiv</a> · <a href="https://github.com/ilievanadezhda/law"><img src="https://img.shields.io/github/stars/ilievanadezhda/law?style=social&label=Code" alt="Code"></a> | 🌊 Vocabulary embeddings |
 | 2026‑12‑21 | <b>Learned Relay Representations</b> for Forward-Thinking Discrete Diffusion Models | <a href="https://arxiv.org/abs/2605.22967">arXiv</a> · <a href="https://www.alphaxiv.org/abs/2605.22967">alphaXiv</a> · <a href="https://github.com/jacopo-minniti/relay"><img src="https://img.shields.io/github/stars/jacopo-minniti/relay?style=social&label=Code" alt="Code"></a> | 🔀 Hybrid &amp; scheduled |
 | 2026‑11‑20 | <b>ChainFlow</b>: Few-Step Latent Flow Matching for Speculative Decoding | <a href="https://arxiv.org/abs/2611.08669">arXiv</a> · <a href="https://www.alphaxiv.org/abs/2611.08669">alphaXiv</a> | 🧭 Guidance &amp; inference |
@@ -95,7 +95,7 @@ Papers added after the survey's literature cutoff (November 2, 2026) will appear
 
 ## 📚 More papers
 
-These are the remaining 116 papers, grouped by model family and listed newest first. Click a family to open its table.
+These are the remaining papers, grouped by model family and listed newest first. Click a family to open its table.
 
 <details>
 <summary><b>🌊 Vocabulary embeddings</b> (14 papers)</summary>
@@ -156,7 +156,7 @@ These are the remaining 116 papers, grouped by model family and listed newest fi
 
 | Date | Paper | Links | Venue |
 |:--|:--|:--|:--|
-| 2026‑11‑27 | <b>SwaFlow</b>: A Fully Open Suite for Studying Riemannian Flow Language Models Across Training and Scale | <a href="https://arxiv.org/abs/2611.38244">arXiv</a> · <a href="https://github.com/swallow-llm/swaflow-suite"><img src="https://img.shields.io/github/stars/swallow-llm/swaflow-suite?style=social&label=Code" alt="Code"></a> | arXiv 2026 |
+| 2026‑11‑27 | <b>SwaFlow</b>: A Fully Open Suite for Studying Riemannian Flow Language Models Across Training and Scale | <a href="https://arxiv.org/abs/2611.38244">arXiv</a> · <a href="https://www.alphaxiv.org/abs/2611.38244">alphaXiv</a> · <a href="https://github.com/swallow-llm/swaflow-suite"><img src="https://img.shields.io/github/stars/swallow-llm/swaflow-suite?style=social&label=Code" alt="Code"></a> | arXiv 2026 |
 | 2026‑10‑26 | <b>SBD</b>: Spherical Brownian Diffusion for Language Modeling | <a href="https://arxiv.org/abs/2610.35101">arXiv</a> · <a href="https://www.alphaxiv.org/abs/2610.35101">alphaXiv</a> | arXiv 2026 |
 | 2026‑10‑23 | <b>LLaCO</b>: Continuous Diffusion for Large Language Models with Competition-Aware Semantic Scheduling | <a href="https://arxiv.org/abs/2610.32604">arXiv</a> · <a href="https://www.alphaxiv.org/abs/2610.32604">alphaXiv</a> · <a href="https://github.com/WhenGIX/LLaCO"><img src="https://img.shields.io/github/stars/WhenGIX/LLaCO?style=social&label=Code" alt="Code"></a> | arXiv 2026 |
 | 2026‑09‑28 | <b>SDM</b>: Simplex Diffusion Models | <a href="https://arxiv.org/abs/2609.35553">arXiv</a> · <a href="https://www.alphaxiv.org/abs/2609.35553">alphaXiv</a> | arXiv 2026 |
@@ -248,7 +248,7 @@ These are the remaining 116 papers, grouped by model family and listed newest fi
 
 | Date | Paper | Links | Venue |
 |:--|:--|:--|:--|
-| 2026‑12‑15 | <b>AdaELF</b>: Adaptive Sampling for Efficient Embedded Language Flows via Convergence-Aware Early Stopping and $\hat{x}_0$-Decoding | <a href="https://arxiv.org/abs/2612.23806">arXiv</a> | arXiv 2026 |
+| 2026‑12‑15 | <b>AdaELF</b>: Adaptive Sampling for Efficient Embedded Language Flows via Convergence-Aware Early Stopping and $\hat{x}_0$-Decoding | <a href="https://arxiv.org/abs/2612.23806">arXiv</a> · <a href="https://www.alphaxiv.org/abs/2612.23806">alphaXiv</a> | arXiv 2026 |
 | 2026‑11‑05 | <b>ChainFlow</b>: Few-Step Latent Flow Matching for Speculative Decoding | <a href="https://arxiv.org/abs/2611.08669">arXiv</a> · <a href="https://www.alphaxiv.org/abs/2611.08669">alphaXiv</a> | arXiv 2026 |
 | 2026‑10‑30 | <b>RangeSWA</b>: Training-Free Length Extrapolation for Continuous Diffusion Language Models | <a href="https://arxiv.org/abs/2610.42084">arXiv</a> · <a href="https://www.alphaxiv.org/abs/2610.42084">alphaXiv</a> | arXiv 2026 |
 | 2026‑10‑21 | <b>GRAFT</b>: Restoring the Missing Sampling Interface in Continuous Diffusion Language Models | <a href="https://arxiv.org/abs/2610.29136">arXiv</a> · <a href="https://www.alphaxiv.org/abs/2610.29136">alphaXiv</a> | arXiv 2026 |
@@ -274,9 +274,9 @@ These are the remaining 116 papers, grouped by model family and listed newest fi
 
 | Date | Paper | Links | Venue |
 |:--|:--|:--|:--|
-| 2026‑12‑04 | <b>Unified Continuous Diffusion</b> for Multimodal Modeling | <a href="https://arxiv.org/abs/2612.06732">arXiv</a> · <a href="https://cvlab-kaist.github.io/Unified-Continuous-Diffusion/">Project</a> | arXiv 2026 |
-| 2026‑11‑20 | <b>Open CDLM</b>: A Benchmark and Library for Continuous Diffusion Language Models | <a href="https://arxiv.org/abs/2611.27536">arXiv</a> · <a href="https://github.com/polyadic-research/open_cdlm"><img src="https://img.shields.io/github/stars/polyadic-research/open_cdlm?style=social&label=Code" alt="Code"></a> | arXiv 2026 |
-| 2026‑10‑29 | <b>The Generative Gap Between Speculative Drafter and Continuous Diffusion Language Model</b> | <a href="https://arxiv.org/abs/2610.40847">arXiv</a> | arXiv 2026 |
+| 2026‑12‑04 | <b>Unified Continuous Diffusion</b> for Multimodal Modeling | <a href="https://arxiv.org/abs/2612.06732">arXiv</a> · <a href="https://www.alphaxiv.org/abs/2612.06732">alphaXiv</a> · <a href="https://cvlab-kaist.github.io/Unified-Continuous-Diffusion/">Project</a> | arXiv 2026 |
+| 2026‑11‑20 | <b>Open CDLM</b>: A Benchmark and Library for Continuous Diffusion Language Models | <a href="https://arxiv.org/abs/2611.27536">arXiv</a> · <a href="https://www.alphaxiv.org/abs/2611.27536">alphaXiv</a> · <a href="https://github.com/polyadic-research/open_cdlm"><img src="https://img.shields.io/github/stars/polyadic-research/open_cdlm?style=social&label=Code" alt="Code"></a> | arXiv 2026 |
+| 2026‑10‑29 | <b>The Generative Gap Between Speculative Drafter and Continuous Diffusion Language Model</b> | <a href="https://arxiv.org/abs/2610.40847">arXiv</a> · <a href="https://www.alphaxiv.org/abs/2610.40847">alphaXiv</a> | arXiv 2026 |
 | 2026‑10‑20 | <b>JUICE</b>: Unified Multimodal Modeling in Pretrained Representation Spaces | <a href="https://arxiv.org/abs/2610.28801">arXiv</a> · <a href="https://www.alphaxiv.org/abs/2610.28801">alphaXiv</a> · <a href="https://github.com/Ced3-han/JUICE-Code"><img src="https://img.shields.io/github/stars/Ced3-han/JUICE-Code?style=social&label=Code" alt="Code"></a> | arXiv 2026 |
 | 2026‑10‑09 | <b>Multimodal CoBit</b>: Multimodal Co-Generation With Continuous Bitstream Diffusion | <a href="https://arxiv.org/abs/2610.14349">arXiv</a> · <a href="https://www.alphaxiv.org/abs/2610.14349">alphaXiv</a> · <a href="https://github.com/GBATZOLIS/BitstreamDiffusion"><img src="https://img.shields.io/github/stars/GBATZOLIS/BitstreamDiffusion?style=social&label=Code" alt="Code"></a> | arXiv 2026 |
 | 2026‑10‑07 | <b>Efficient FLM Reasoning</b>: Efficient Reasoning with Flow Language Models | <a href="https://arxiv.org/abs/2610.09416">arXiv</a> · <a href="https://www.alphaxiv.org/abs/2610.09416">alphaXiv</a> | arXiv 2026 |
